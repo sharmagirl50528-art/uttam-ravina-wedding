@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#570b18">
+<title>Uttam &amp; Ravina — Wedding Invitation</title>
+<style>
+:root{--wine:#570b18;--deep:#26050c;--gold:#e9ca7c;--pale:#fff2d4;--line:#cda653}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--deep);color:var(--pale);font-family:Georgia,'Times New Roman',serif}
+button,a{font:inherit}
+.hero{min-height:100svh;padding:28px 16px;display:grid;place-items:center;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 25%,#8c2634 0,#570b18 48%,#26050c 100%)}
+.hero:before,.hero:after{content:"❧";position:absolute;color:#e9ca7c33;font-size:190px;line-height:1;top:8%;pointer-events:none}
+.hero:before{left:-60px;transform:rotate(-35deg)}.hero:after{right:-60px;transform:scaleX(-1) rotate(-35deg)}
+.frame{width:min(100%,680px);padding:clamp(30px,7vw,60px) 22px;border:1px solid var(--gold);outline:1px solid #e9ca7c77;outline-offset:7px;border-radius:190px 190px 22px 22px;text-align:center;background:linear-gradient(155deg,#791728ed,#350711f5);box-shadow:0 25px 90px #0009;position:relative}
+.kicker{font:11px/1.7 Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:var(--gold)}
+.ornament{color:var(--gold);font-size:28px;margin:17px}
+.names{font-size:clamp(45px,10vw,76px);font-weight:normal;line-height:1;margin:15px 0;color:#f4d991;text-shadow:0 4px 24px #e9ca7c44}
+.amp{font-size:27px;color:#fff0c5;margin:12px}
+.rule{width:150px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:25px auto}
+.lead{font-size:17px;line-height:1.75;max-width:470px;margin:0 auto;color:#fff0d4}
+.pill{display:inline-block;border:1px solid #e9ca7c88;border-radius:40px;padding:10px 17px;margin-top:22px;color:var(--gold);font:11px Arial,sans-serif;letter-spacing:2px}
+section.content{max-width:760px;margin:auto;padding:62px 18px;text-align:center}
+h2{font-size:30px;font-weight:normal;color:var(--gold);margin:0 0 14px}
+.sub{font:11px Arial,sans-serif;letter-spacing:3px;color:#d8b86c;text-transform:uppercase}
+.panel{border:1px solid #cda65388;border-radius:16px;padding:25px 18px;background:linear-gradient(145deg,#651120,#390812);box-shadow:0 12px 35px #0004}
+.details{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:24px}
+.detail{padding:17px 8px;border:1px solid #cda65366;border-radius:12px;background:#ffffff08}
+.detail b{display:block;font:10px Arial,sans-serif;letter-spacing:2px;color:var(--gold);margin-bottom:10px}
+.detail span{font-size:17px;line-height:1.5}
+.countdown{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin:24px 0 5px}
+.unit{min-width:68px;padding:12px 8px;border:1px solid #cda65377;border-radius:10px;background:#ffffff08}
+.unit strong{display:block;font-size:27px;font-weight:normal;color:var(--gold)}
+.unit small{font:9px Arial,sans-serif;letter-spacing:1.5px;color:#f7e7c3}
+.venue{font-size:18px;line-height:1.65;margin:15px 0 20px}
+.buttons{display:flex;justify-content:center;gap:11px;flex-wrap:wrap;margin-top:22px}
+.btn{display:inline-block;border:1px solid var(--gold);border-radius:30px;padding:13px 19px;text-decoration:none;background:linear-gradient(135deg,#f3d990,#c99b45);color:#390812;font:bold 11px Arial,sans-serif;letter-spacing:1px;cursor:pointer}
+.btn.alt{background:transparent;color:var(--gold)}
+.timeline{display:grid;gap:12px;max-width:480px;margin:24px auto 0;text-align:left}
+.timeline article{border-left:2px solid var(--gold);padding:4px 0 4px 18px}
+.timeline strong{color:var(--gold);font-size:17px}.timeline p{margin:6px 0 0;line-height:1.5;color:#f8e8c7}
+.footer{text-align:center;padding:28px 16px 45px;color:#d7b76d;font-size:13px;letter-spacing:1px}
+#musicStatus{font:11px Arial,sans-serif;color:#e9ca7c;margin-top:12px}
+@media(max-width:420px){.details{gap:8px}.detail span{font-size:15px}.frame{padding-left:16px;padding-right:16px}}
+@media(prefers-reduced-motion:no-preference){.ornament{animation:glow 3s ease-in-out infinite alternate}@keyframes glow{from{opacity:.65;transform:scale(.96)}to{opacity:1;transform:scale(1.04)}}}
+</style>
+</head>
+<body>
+<header class="hero" id="home">
+ <div class="frame">
+  <div class="kicker">With the blessings of our families</div>
+  <div class="ornament">❧ ✦ ❧</div>
+  <div class="kicker">Together with their families</div>
+  <h1 class="names">Uttam</h1><div class="amp">&amp;</div><h1 class="names">Ravina</h1>
+  <div class="rule"></div>
+  <div class="kicker">Are tying the knot</div>
+  <p class="lead">With hearts full of joy, we invite you to join us as we begin our beautiful journey together. Your presence and blessings will make our celebration truly special.</p>
+  <div class="pill">11 · MARCH · 2027</div>
+  <div class="buttons"><a class="btn" href="#details">VIEW INVITATION</a><button class="btn alt" id="musicBtn" type="button">♫ PLAY WELCOME TONE</button></div>
+  <div id="musicStatus" aria-live="polite">A gentle welcome tone is available</div>
+ </div>
+</header>
+
+<section class="content" id="details">
+ <div class="sub">The celebration</div><h2>Wedding Details</h2>
+ <div class="panel">
+  <div class="details">
+   <div class="detail"><b>THE DATE</b><span>Thursday<br>11 March 2027</span></div>
+   <div class="detail"><b>THE TIME</b><span>6:00 AM<br>Morning</span></div>
+  </div>
+  <div class="rule"></div>
+  <div class="sub">Wedding venue</div>
+  <div class="venue">Ghanchiyo Ka Chohta<br>Bagra</div>
+  <div class="buttons">
+   <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Ghanchiyo+Ka+Chohta%2C+Bagra">OPEN IN GOOGLE MAPS</a>
+   <a class="btn alt" href="https://www.google.com/calendar/render?action=TEMPLATE&amp;text=Uttam%20%26%20Ravina%20Wedding&amp;dates=20270311T003000Z%2F20270311T023000Z&amp;details=Wedding%20celebration%20of%20Uttam%20and%20Ravina&amp;location=Ghanchiyo%20Ka%20Chohta%2C%20Bagra" target="_blank" rel="noopener">SAVE THE DATE</a>
+  </div>
+ </div>
+</section>
+
+<section class="content">
+ <div class="sub">The big day is coming</div><h2>Wedding Countdown</h2>
+ <div class="countdown" aria-live="polite">
+  <div class="unit"><strong id="days">---</strong><small>DAYS</small></div>
+  <div class="unit"><strong id="hours">--</strong><small>HOURS</small></div>
+  <div class="unit"><strong id="minutes">--</strong><small>MINUTES</small></div>
+  <div class="unit"><strong id="seconds">--</strong><small>SECONDS</small></div>
+ </div>
+</section>
+
+<section class="content">
+ <div class="sub">With love and blessings</div><h2>Your Presence Matters</h2>
+ <div class="panel">
+  <p class="lead">Come celebrate love, laughter and the beginning of forever with Uttam &amp; Ravina. We look forward to celebrating this special day with you.</p>
+  <div class="buttons">
+   <button class="btn" id="shareBtn" type="button">SHARE INVITATION</button>
+   <a class="btn alt" id="whatsappBtn" href="#" target="_blank" rel="noopener">SEND RSVP ON WHATSAPP</a>
+  </div>
+ </div>
+</section>
+<footer class="footer">UTTAM ♥ RAVINA<br><br>Two hearts · One beautiful journey</footer>
+<script>
+const target=new Date('2027-03-11T06:00:00+05:30').getTime();
+function tick(){let n=Math.max(0,target-Date.now());const vals=[Math.floor(n/86400000),Math.floor(n%86400000/3600000),Math.floor(n%3600000/60000),Math.floor(n%60000/1000)];['days','hours','minutes','seconds'].forEach((id,i)=>document.getElementById(id).textContent=i?String(vals[i]).padStart(2,'0'):vals[i]);}
+tick();setInterval(tick,1000);
+const inviteText='You are warmly invited to the wedding of Uttam & Ravina on 11 March 2027 at 6:00 AM, Ghanchiyo Ka Chohta, Bagra.';
+document.getElementById('shareBtn').addEventListener('click',async()=>{if(navigator.share){try{await navigator.share({title:'Uttam & Ravina Wedding Invitation',text:inviteText,url:location.href});}catch(e){}}else if(navigator.clipboard){await navigator.clipboard.writeText(inviteText+' '+location.href);alert('Invitation details copied.');}else{prompt('Copy invitation details',inviteText+' '+location.href);}});
+document.getElementById('whatsappBtn').href='https://wa.me/?text='+encodeURIComponent(inviteText+' Please confirm your presence. Thank you!');
+let audioCtx=null,osc=null,gain=null;
+document.getElementById('musicBtn').addEventListener('click',()=>{const btn=document.getElementById('musicBtn'),status=document.getElementById('musicStatus');if(osc){try{osc.stop()}catch(e){}osc=null;btn.textContent='♫ PLAY WELCOME TONE';status.textContent='Welcome tone paused';return;}const AC=window.AudioContext||window.webkitAudioContext;if(!AC){status.textContent='Audio is not supported in this browser';return;}audioCtx=new AC();gain=audioCtx.createGain();gain.gain.value=.035;gain.connect(audioCtx.destination);osc=audioCtx.createOscillator();osc.type='sine';osc.frequency.value=523.25;osc.connect(gain);osc.start();const notes=[523.25,659.25,783.99,659.25,587.33,698.46,783.99,1046.5];let i=0;const play=()=>{if(!osc)return;osc.frequency.setTargetAtTime(notes[i%notes.length],audioCtx.currentTime,.06);i++;};play();const timer=setInterval(()=>{if(!osc){clearInterval(timer);return;}play();},650);btn.textContent='Ⅱ PAUSE WELCOME TONE';status.textContent='Soft original welcome melody playing';});
+</script>
+</body>
+</html>
